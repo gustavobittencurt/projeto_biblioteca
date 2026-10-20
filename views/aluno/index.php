@@ -25,6 +25,7 @@
     <script src="../../js/color-modes.js"></script>
     <link href="../../css/bootstrap.min.css" rel="stylesheet" />
     <meta name="theme-color" content="#712cf9" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <link href="../../css/dashboard.css" rel="stylesheet" />
     <style>
       .bd-placeholder-img {
@@ -390,11 +391,11 @@
                   <td><?= $aluno->getEmail() ?></td>
                   <td><?= $aluno->getMatricula() ?></td>
                   <td>
-                    <a href="edit.php?id=<?= $aluno->getId() ?>">
-                      Editar
+                    <a tilte="Editar" href="edit.php?id=<?= $aluno->getId() ?>">
+                      <i class="bi bi-pencil"></i>
                     </a>
-                    <a href="destroy.php?id=<?= $aluno->getId() ?>">
-                      Excluir
+                    <a  class="link-danger" title="Excluir" href="destroy.php?id=<?= $aluno->getId() ?>">
+                      <i class="bi bi-trash"></i>
                     </a>
                   </td>
                 </tr>

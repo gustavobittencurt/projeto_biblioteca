@@ -85,7 +85,7 @@ class AlunoDAO {
     }
 
     // UPDATE -
-    public function update($aluno) {
+    public function update($aluno) {                                
         try {
             $query = BD::getConexao()->prepare(
                 "UPDATE aluno
