@@ -23,6 +23,7 @@
       href="https://getbootstrap.com/docs/5.3/examples/dashboard/"
     />
     <script src="../../js/color-modes.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
     <link href="../../css/bootstrap.min.css" rel="stylesheet" />
     <meta name="theme-color" content="#712cf9" />
     <link href="../../css/dashboard.css" rel="stylesheet" />
@@ -370,6 +371,11 @@
             <h1 class="h2">Gerenciamento de Categorias</h1>
             
           </div>
+
+          <p>
+              <a href="create.php">Nova Categoria </a>
+          </p>
+          
           
           <div class="table-responsive small">
             <table class="table table-hover">
@@ -377,12 +383,21 @@
                 <th>ID</th>
                 <th>Nome</th>
                 <th>Descrição</th>
+                <th>Ações</th>
               </tr>
               <?php foreach($dao->read() as $categoria) : ?>
                 <tr>
                   <td><?= $categoria->getId() ?></td>
                   <td><?= $categoria->getNome() ?></td>
                   <td><?= $categoria->getDescricao() ?></td>
+                  <td>
+                    <a title="Editar" href="edit.php?id=<?= $categoria->getId() ?>">
+                      <i class="bi bi-pencil"></i>
+                    </a>
+                    <a  class="link-danger" title="Excluir" href="destroy.php?id=<?= $categoria->getId() ?>">
+                      <i class="bi bi-trash"></i>
+                    </a>
+                  </td>
                 </tr>
               <?php endforeach ?>
             </table>

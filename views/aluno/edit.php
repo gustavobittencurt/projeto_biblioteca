@@ -392,7 +392,7 @@
         
           <div class="form-group">
             <input type="reset" value="Limpar" class="btn btn-success">
-              <input type="submit" value="Cadastrar" class="btn btn-success">
+              <input type="submit" value="Editar" class="btn btn-success">
             </div>
         </form>
         </main>

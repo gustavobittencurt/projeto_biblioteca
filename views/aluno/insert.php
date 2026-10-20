@@ -10,7 +10,7 @@
     $aluno->setEmail($_POST['email']);
     $aluno->setMatricula($_POST['matricula']);
       
-    $dao = new AlunoDAO ();
-    $dao->create ($aluno);
+    $dao = new AlunoDAO();
+    $dao->create($aluno);
 
     header('location: index.php');
