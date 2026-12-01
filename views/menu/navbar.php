@@ -1,124 +1,94 @@
-<div class="offcanvas-body d-md-flex flex-column p-0 pt-lg-3 overflow-y-auto"
-            >
-              <ul class="nav flex-column">
-                <li class="nav-item">
-                  <a
-                    class="nav-link d-flex align-items-center gap-2 active"
-                    aria-current="page"
-                    href="#"
-                  >
-                    <svg class="bi" aria-hidden="true">
-                      <use xlink:href="#house-fill"></use>
-                    </svg>
-                    Dashboard
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link d-flex align-items-center gap-2" href="../aluno">
-                    <svg class="bi" aria-hidden="true">
-                      <use xlink:href="#people"></use>
-                    </svg>
-                    Alunos
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link d-flex align-items-center gap-2" href="../autor">
-                    <svg class="bi" aria-hidden="true">
-                      <use xlink:href="#people"></use>
-                    </svg>
-                    Autores
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link d-flex align-items-center gap-2" href="../editora">
-                    <svg class="bi" aria-hidden="true">
-                      <use xlink:href="#file-earmark"></use>
-                    </svg>
-                    Editoras
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link d-flex align-items-center gap-2" href="../categoria">
-                    <svg class="bi" aria-hidden="true">
-                      <use xlink:href="#graph-up"></use>
-                    </svg>
-                    Categorias
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link d-flex align-items-center gap-2" href="#">
-                    <svg class="bi" aria-hidden="true">
-                      <use xlink:href="#puzzle"></use>
-                    </svg>
-                    Integrations
-                  </a>
-                </li>
-              </ul>
-              <h6
-                class="sidebar-heading d-flex justify-content-between align-items-center px-3 mt-4 mb-1 text-body-secondary text-uppercase"
-              >
-                <span>Saved reports</span>
-                <a
-                  class="link-secondary"
-                  href="#"
-                  aria-label="Add a new report"
-                >
-                  <svg class="bi" aria-hidden="true">
-                    <use xlink:href="#plus-circle"></use>
-                  </svg>
-                </a>
-              </h6>
-              <ul class="nav flex-column mb-auto">
-                <li class="nav-item">
-                  <a class="nav-link d-flex align-items-center gap-2" href="#">
-                    <svg class="bi" aria-hidden="true">
-                      <use xlink:href="#file-earmark-text"></use>
-                    </svg>
-                    Current month
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link d-flex align-items-center gap-2" href="#">
-                    <svg class="bi" aria-hidden="true">
-                      <use xlink:href="#file-earmark-text"></use>
-                    </svg>
-                    Last quarter
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link d-flex align-items-center gap-2" href="#">
-                    <svg class="bi" aria-hidden="true">
-                      <use xlink:href="#file-earmark-text"></use>
-                    </svg>
-                    Social engagement
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link d-flex align-items-center gap-2" href="#">
-                    <svg class="bi" aria-hidden="true">
-                      <use xlink:href="#file-earmark-text"></use>
-                    </svg>
-                    Year-end sale
-                  </a>
-                </li>
-              </ul>
-              <hr class="my-3" />
-              <ul class="nav flex-column mb-auto">
-                <li class="nav-item">
-                  <a class="nav-link d-flex align-items-center gap-2" href="#">
-                    <svg class="bi" aria-hidden="true">
-                      <use xlink:href="#gear-wide-connected"></use>
-                    </svg>
-                    Settings
-                  </a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link d-flex align-items-center gap-2" href="#">
-                    <svg class="bi" aria-hidden="true">
-                      <use xlink:href="#door-closed"></use>
-                    </svg>
-                    Sign out
-                  </a>
-                </li>
-              </ul>
-            </div>
+
+<div class="offcanvas-body d-md-flex flex-column p-0 pt-lg-3 overflow-y-auto">
+
+    <ul class="nav flex-column">
+
+        <li class="nav-item">
+            <a class="nav-link d-flex align-items-center gap-2" href="#">
+                <i class="bi bi-speedometer2"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link d-flex align-items-center gap-2" href="../aluno">
+                <i class="bi bi-mortarboard"></i>
+                Alunos
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link d-flex align-items-center gap-2" href="../autor">
+                <i class="bi bi-person-badge"></i>
+                Autores
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link d-flex align-items-center gap-2" href="../editora">
+                <i class="bi bi-building"></i>
+                Editora
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link d-flex align-items-center gap-2" href="../categoria">
+                <i class="bi bi-tags"></i>
+                Categorias
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link d-flex align-items-center gap-2" href="../Livro">
+                <i class="bi bi-book"></i>
+                Livros
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link d-flex align-items-center gap-2" href="../Emprestimo">
+                <i class="bi bi-book"></i>
+                Emprestimo
+            </a>
+        </li>
+
+    </ul>
+
+    <hr class="my-3">
+
+    <h6 class="sidebar-heading px-3 mt-2 mb-2 text-body-secondary text-uppercase">
+        Relatórios
+    </h6>
+
+    <ul class="nav flex-column mb-auto">
+
+        <li class="nav-item">
+            <a class="nav-link d-flex align-items-center gap-2" href="#">
+                <i class="bi bi-file-earmark-text"></i>
+                Relatórios
+            </a>
+        </li>
+
+    </ul>
+
+    <hr class="my-3">
+
+    <ul class="nav flex-column mb-3">
+
+        <li class="nav-item">
+            <a class="nav-link d-flex align-items-center gap-2" href="#">
+                <i class="bi bi-gear"></i>
+                Configurações
+            </a>
+        </li>
+
+        <li class="nav-item">
+            <a class="nav-link d-flex align-items-center gap-2" href="#">
+                <i class="bi bi-box-arrow-right"></i>
+                Sair
+            </a>
+        </li>
+
+    </ul>
+
+</div>

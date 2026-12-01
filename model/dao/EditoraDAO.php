@@ -48,32 +48,37 @@
             }
         }
 
-        // FIND - 
-        public function find($id) {
-            try {
-                $query = BD::getConexao()->prepare(
-                    "SELECT * FROM editora WHERE id_editora = :i"
-                    );
-                $query->bindValue(':i', $id, PDO::PARAM_INT);
+     // FIND
+public function find($id) {
+    try {
+        $query = BD::getConexao()->prepare(
+            "SELECT * FROM editora WHERE id_editora = :i"
+        );
 
-                if (!$query->execute()) {
-                    print_r($query->errorInfo());
-                }
+        $query->bindValue(':i', $id, PDO::PARAM_INT);
 
-                if($linha = $query->fetch(PDO::FETCH_ASSOC)) {
-                    $editora = new Editora();
-                    $editora->setId($linha['id_editora']);
-                    $editora->setNome($linha['nome']);
-                    $editora->setCidade($linha['cidade']);
-                }
-
-                return $editora;
-            } 
-            catch (PDOException $e) {
-                echo "Erro #3: " . $e->getMessage();
-            }
-            
+        if (!$query->execute()) {
+            print_r($query->errorInfo());
         }
+
+        $linha = $query->fetch(PDO::FETCH_ASSOC);
+
+        if ($linha) {
+            $editora = new Editora();
+            $editora->setId($linha['id_editora']);
+            $editora->setNome($linha['nome']);
+            $editora->setCidade($linha['cidade']);
+
+            return $editora;
+        }
+
+        return null;
+
+    } catch (PDOException $e) {
+        echo "Erro #3: " . $e->getMessage();
+        return null;
+    }
+}
 
         // UPDATE -
         public function update($editora) {                                

@@ -47,33 +47,37 @@
                 echo "Erro #2: " . $e->getMessage();
             }
         }
+// FIND - Buscar autor por ID
+public function find($id) {
+    try {
+        $query = BD::getConexao()->prepare(
+            "SELECT * FROM autor WHERE id_autor = :i"
+        );
 
-        // FIND - 
-        public function find($id) {
-            try {
-                $query = BD::getConexao()->prepare(
-                    "SELECT * FROM autor WHERE id_autor = :i"
-                    );
-                $query->bindValue(':i', $id, PDO::PARAM_INT);
+        $query->bindValue(':i', $id, PDO::PARAM_INT);
 
-                if (!$query->execute()) {
-                    print_r($query->errorInfo());
-                }
-
-                if($linha = $query->fetch(PDO::FETCH_ASSOC)) {
-                    $autor = new Autor();
-                    $autor->setId($linha['id_autor']);
-                    $autor->setNome($linha['nome']);
-                    $autor->setNacionalidade($linha['nacionalidade']);
-                }
-
-                return $autor;
-            } 
-            catch (PDOException $e) {
-                echo "Erro #3: " . $e->getMessage();
-            }
-            
+        if (!$query->execute()) {
+            print_r($query->errorInfo());
         }
+
+        $linha = $query->fetch(PDO::FETCH_ASSOC);
+
+        if ($linha) {
+            $autor = new Autor();
+            $autor->setId($linha['id_autor']);
+            $autor->setNome($linha['nome']);
+            $autor->setNacionalidade($linha['nacionalidade']);
+
+            return $autor;
+        }
+
+        return null;
+
+    } catch (PDOException $e) {
+        echo "Erro #3: " . $e->getMessage();
+        return null;
+    }
+}
 
         // UPDATE -
         public function update($autor) {                                
