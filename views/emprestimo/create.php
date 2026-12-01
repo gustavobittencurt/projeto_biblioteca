@@ -52,7 +52,7 @@
                             <div class="form-group">
                                 <label for="id_aluno">Aluno</label>
                                 <select name="id_aluno" class="form-control" required>
-                                    <option value="">Selecione um aluno</option>
+                                    <option value="">Selecione um Aluno</option>
 
                                     <?php foreach($daoAluno->read() as $aluno) : ?>
                                         <option value="<?= $aluno->getId() ?>">

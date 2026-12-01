@@ -95,13 +95,13 @@
                 <!-- Título -->
                 <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
 
-                    <h1 class="h2">Gerenciamento de empréstimos</h1>
+                    <h1 class="h2">Gerenciamento de Empréstimos</h1>
 
                 </div>
 
                 <!-- Botão cadastrar -->
                 <p>
-                    <a href="create.php">Novo empréstimo</a>
+                    <a href="create.php">Novo Empréstimo</a>
                 </p>
 
                 <!-- Tabela -->
@@ -112,8 +112,8 @@
                         <thead>
                             <tr>
                                 <th>ID</th>
-                                <th>Data empréstimo</th>
-                                <th>Data devolução</th>
+                                <th>Data Empréstimo</th>
+                                <th>Data Devolução</th>
                                 <th>Aluno</th>
                                 <th>Ações</th>
                             </tr>

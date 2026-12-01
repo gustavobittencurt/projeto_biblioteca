@@ -381,7 +381,7 @@
             <input type="reset" value="Limpar" class="btn btn-success">
             <input type="submit" value="Cadastrar" class="btn btn-success">
         </form>
-            </div>
+        </div>
         </main>
       </div>
     </div>
